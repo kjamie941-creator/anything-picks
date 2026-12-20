@@ -46,13 +46,16 @@
 
 ## 배포
 
-- Vercel 프로젝트 `shorts-revenue-engine`의 **Root Directory = `hub`** (GitHub `main` 푸시 시 자동 배포).
-- 대안: `hub/` 폴더 내용을 GitHub Pages(공개 저장소) 루트로 올려도 그대로 동작합니다(정적 파일만 사용, `.nojekyll` 포함).
+- **현재 라이브 (GitHub Pages)**: 공개 저장소 `kjamie941-creator/anything-picks`(이 `hub/` 내용만 미러링) → `main` 루트에서 Pages 배포.
+  - 한국어: https://kjamie941-creator.github.io/anything-picks/
+  - 일본어: https://kjamie941-creator.github.io/anything-picks/?lang=ja
+  - `hub/items.json`·썸네일·`index.html`을 고친 뒤 `bash hub/sync_to_github_pages.sh` 한 번으로 반영.
+- **Vercel (선택)**: 프로젝트 `anything-picks`를 저장소 `kjamie941-creator/shorts-revenue-engine`의 **Root Directory = `hub`**로 Import하면 `https://anything-picks.vercel.app`로 배포되고, 이후 `main` 푸시마다 자동 배포. (새 프로젝트 첫 Import 때만 2단계 인증 6자리 코드 필요.)
 
-## 채널 프로필 연결
+## 채널 프로필 연결 (적용됨)
 
-- `무엇이든` (`@무엇이든7`, `UCIF5tHiCzEs5a9yYelHDMdw`) → 한국어 URL
-- `なんでも` (`@nandemo_7`, `UCEtjWo8ikOcIxzRnrTgjxAQ`) → `?lang=ja` URL
+- `무엇이든` (`@무엇이든7`, `UCIF5tHiCzEs5a9yYelHDMdw`) → 링크 1번 「추천템 모음」 = https://kjamie941-creator.github.io/anything-picks/
+- `なんでも` (`@nandemo_7`, `UCEtjWo8ikOcIxzRnrTgjxAQ`) → 링크 1번 「おすすめアイテム」 = https://kjamie941-creator.github.io/anything-picks/?lang=ja
 
 ## 로컬 미리보기
 
