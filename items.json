@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-22",
+ "updated_at": "2026-12-23",
  "items": [
+  {
+   "id": "daily_20261223",
+   "created_at": "2026-12-23",
+   "name": {
+    "ko": "메인워크 리바운드 AB 슬라이드 ZC-S4",
+    "ja": "メインウォーク ABスライド リバウンド ZC-S4"
+   },
+   "price": {
+    "ko": "29,800원",
+    "ja": "29,800ウォン"
+   },
+   "note": {
+    "ko": "로켓배송 · 평점 4.4 · 리뷰 2,330건",
+    "ja": "ロケット配送・評価4.4・レビュー2,330件"
+   },
+   "tagline": {
+    "ko": "무릎 꿇고 4륜 롤아웃. 리바운드 스프링이 복귀를 돕고 LCD 타이머·스마트폰 거치대·무릎패드까지. 30×23×16cm로 좁은 거실에도 들어가는 홈트 꿀템.",
+    "ja": "膝をついて4輪ロールアウト。リバウンドスプリングが戻りを補助し、LCDタイマー・スマホスタンド・膝パッドまで付属。30×23×16cmで狭いリビングにも収まる宅トレギア。"
+   },
+   "points": {
+    "ko": [
+     "광폭 4륜 + 리바운드 스프링 복귀 보조",
+     "LCD 타이머 · 스마트폰 거치대 일체형",
+     "무릎패드(38×20×1.5cm) 포함 · 약 2.75kg"
+    ],
+    "ja": [
+     "幅広4輪＋リバウンドスプリングで戻り補助",
+     "LCDタイマー・スマホスタンド一体型",
+     "膝パッド(38×20×1.5cm)付属・約2.75kg"
+    ]
+   },
+   "buy_url": "https://www.coupang.com/vp/products/8541366872?vendorItemId=24729441864",
+   "buy_urls": {
+    "ko": "https://www.coupang.com/vp/products/8541366872?vendorItemId=24729441864",
+    "amazon_jp": "https://www.amazon.co.jp/s?k=AB%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89+%E8%85%B9%E7%AD%8B&tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAB%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%20%E8%85%B9%E7%AD%8B%2F",
+    "amazon_us": "https://www.amazon.com/s?k=ab+slide+roller"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261223.webp",
+   "accent": "#3ED6FF"
+  },
   {
    "id": "daily_20261222",
    "created_at": "2026-12-22",
