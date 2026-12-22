@@ -3,6 +3,7 @@
 쇼츠로 유입된 시청자가 **채널 프로필 첫 번째 링크**를 눌렀을 때 열리는 모바일용 초경량 정적 페이지입니다.
 유튜브 쇼츠는 댓글·설명란의 외부 URL 클릭이 막혀 있어, 제휴 구매 동선을 이 페이지 한 곳으로 모읍니다.
 한국어 모드는 **쿠팡**, 일본어 모드는 **Amazon Japan(amazon.co.jp) · 楽天市場(search.rakuten.co.jp)** 버튼을 보여 줍니다.
+영어권/글로벌 구매용 **Amazon.com(amazon.com)** 짧은 보조 링크(`Amazon.com (Global)`)도 두 모드 모두 카드 하단에 조용한 점선 버튼 한 줄로만 표시됩니다(`buy_urls.amazon_us`, 영어 정보가 있는 항목만).
 
 - 한국어: `https://<배포주소>/` 또는 `?lang=ko` — **무엇이든 추천템 모음**
 - 일본어: `https://<배포주소>/?lang=ja` — **なんでも おすすめアイテム**
@@ -22,6 +23,7 @@
 - 각 카드: 썸네일 + `최신` 배지 → 상품명 → 가격·평점 → 한 줄 설명 → 포인트 3개 → **구매 버튼** → 해당 쇼츠 링크.
   - ko: 쿠팡 버튼 1개 (`buy_urls.ko`)
   - ja: `Amazonで見る` + `楽天市場で見る` 버튼 나란히 (`buy_urls.amazon_jp` / `buy_urls.rakuten`)
+  - 공통(ko·ja): 쇼츠 링크 아래에 조용한 점선 버튼 `🌐 Amazon.com (Global)` + 영어 고지 한 줄 (`buy_urls.amazon_us`)
 - 공정위 문구는 페이지 상단 배너와 `factory.py`가 메타데이터(설명란)에 넣는 문구를 그대로 사용합니다.
 
 ## 새 상품 자동 추가 (factory.py)
@@ -58,11 +60,13 @@
 "buy_urls": {
   "ko": "https://www.coupang.com/vp/products/...",
   "amazon_jp": "https://www.amazon.co.jp/s?k=<검색어>",
+  "amazon_us": "https://www.amazon.com/s?k=<영어 검색어>",
   "rakuten": "https://search.rakuten.co.jp/search/mall/<검색어>/"
 }
 ```
 
 - `amazon_jp`: `topics/<id>.json → amazon_jp.affiliate_url` → `product_url` → `asin` → `search_keywords_ja[0]` 순. `AMAZON_JP_TAG`(또는 `config.json → amazon_jp.tag`)가 있으면 amazon.co.jp URL 에 `?tag=...`를 자동 부착합니다.
+- `amazon_us`: `topics/<id>.json → amazon_us.affiliate_url` → `product_url` → `asin` → `search_keywords_en[0]` 순. `AMAZON_US_TAG`(또는 `config.json → amazon_us.tag`)가 있으면 amazon.com URL 에 `?tag=...`를 자동 부착합니다. 영어 키워드·상품 정보가 없으면 `buy_urls.amazon_us`를 넣지 않습니다.
 - `rakuten`: `topics/<id>.json → rakuten.affiliate_url` → `product_url` → `search_keywords_ja[0]` 순. 실제 수익 링크는 楽天アフィリエイト管理画面で発行한 URL을 `affiliate_url`에 넣습니다(환경변수 `RAKUTEN_AFFILIATE_ID`는 설정 표시용).
 - 인덱스 페이지는 `buy_urls`가 없는 예전 항목이면 `buy_url`로 폴백합니다.
 

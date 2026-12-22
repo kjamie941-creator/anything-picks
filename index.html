@@ -94,6 +94,15 @@
   .buy-row .buy .arrow{font-size:17px;}
   .buy.amazon{background:#FF9900; color:#1A1408; box-shadow:0 8px 22px rgba(255,153,0,.26);}
   .buy.rakuten{background:#BF0000; color:#fff; box-shadow:0 8px 22px rgba(191,0,0,.26);}
+  .global-link{
+    display:flex; align-items:center; justify-content:center; gap:7px;
+    min-height:44px; padding:9px 12px; margin-top:8px; border-radius:12px;
+    border:1px dashed var(--line); background:rgba(255,255,255,.025);
+    color:var(--sub); text-decoration:none; font-size:13px; font-weight:700;
+  }
+  .global-link:hover{background:rgba(255,255,255,.07); color:var(--text);}
+  .global-link .globe{font-size:13px; opacity:.9;}
+  .global-link .arrow{font-size:15px; opacity:.65;}
   .sub-links{display:flex; flex-direction:column; gap:8px; margin-top:10px;}
   .short-link{
     display:flex; align-items:center; justify-content:center; gap:7px;
@@ -164,6 +173,8 @@
       buy: '쿠팡에서 바로 구매하기',
       buyAmazon: 'Amazonで見る',
       buyRakuten: '楽天市場で見る',
+      globalBuy: 'Amazon.com (Global)',
+      globalNote: 'As an Amazon Associate I earn from qualifying purchases.',
       watchShort: '이 아이템 소개한 쇼츠 보기',
       footerNote: '가격·재고·배송 조건은 쿠팡 페이지 기준이며 달라질 수 있어요.',
       footerDisclosure: '쿠팡 파트너스 · PR',
@@ -183,6 +194,8 @@
       buy: 'Coupangで今すぐ見る',
       buyAmazon: 'Amazonで見る',
       buyRakuten: '楽天市場で見る',
+      globalBuy: 'Amazon.com (Global)',
+      globalNote: 'As an Amazon Associate I earn from qualifying purchases.',
       watchShort: 'このアイテムを紹介したショートを見る',
       footerNote: '価格・在庫・配送条件はAmazon・楽天市場の各ページ時点のもので、変わることがあります。',
       footerDisclosure: 'Amazonアソシエイト・楽天アフィリエイト・PR',
@@ -310,6 +323,18 @@
           sub.appendChild(link);
         }
         if (sub.childNodes.length) body.appendChild(sub);
+      }
+
+      // 글로벌(Amazon.com) 보조 링크 — ko/ja 메인 버튼을 가리지 않게 조용한 점선 버튼 한 줄로만 둔다
+      if (bu.amazon_us) {
+        var gl = el('a', 'global-link');
+        gl.href = bu.amazon_us; gl.target = '_blank'; gl.rel = 'noopener sponsored';
+        gl.setAttribute('aria-label', t.globalBuy + ' — ' + t.globalNote);
+        gl.appendChild(el('span', 'globe', '🌐')).setAttribute('aria-hidden', 'true');
+        gl.appendChild(el('span', '', t.globalBuy));
+        gl.appendChild(el('span', 'arrow', '→')).setAttribute('aria-hidden', 'true');
+        body.appendChild(gl);
+        body.appendChild(el('p', 'affil-note', t.globalNote));
       }
       card.appendChild(body);
       list.appendChild(card);

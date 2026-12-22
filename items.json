@@ -36,7 +36,8 @@
    "buy_urls": {
     "ko": "https://www.coupang.com/vp/products/8918330020?vendorItemId=21675127652",
     "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%82%B4%E3%83%AB%E3%83%95+%E3%82%B9%E3%82%A4%E3%83%B3%E3%82%B0+%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8A%E3%83%BC",
-    "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B4%E3%83%AB%E3%83%95%20%E3%82%B9%E3%82%A4%E3%83%B3%E3%82%B0%20%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8A%E3%83%BC/"
+    "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%B4%E3%83%AB%E3%83%95%20%E3%82%B9%E3%82%A4%E3%83%B3%E3%82%B0%20%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8A%E3%83%BC/",
+    "amazon_us": "https://www.amazon.com/s?k=golf+swing+trainer"
    },
    "shorts": {
     "ko": "https://youtube.com/shorts/wKVB6GovbrU",
@@ -80,7 +81,8 @@
    "buy_urls": {
     "ko": "https://www.coupang.com/vp/products/4762708909?vendorItemId=90930062867",
     "amazon_jp": "https://www.amazon.co.jp/s?k=%E6%87%B8%E5%9E%82%E3%83%90%E3%83%BC+%E3%83%89%E3%82%A2%E6%9E%A0",
-    "rakuten": "https://search.rakuten.co.jp/search/mall/%E6%87%B8%E5%9E%82%E3%83%90%E3%83%BC%20%E3%83%89%E3%82%A2%E6%9E%A0/"
+    "rakuten": "https://search.rakuten.co.jp/search/mall/%E6%87%B8%E5%9E%82%E3%83%90%E3%83%BC%20%E3%83%89%E3%82%A2%E6%9E%A0/",
+    "amazon_us": "https://www.amazon.com/s?k=doorway+pull+up+bar"
    },
    "shorts": {
     "ko": "https://youtube.com/shorts/TnfQMXSL23A",
@@ -124,7 +126,8 @@
    "buy_urls": {
     "ko": "https://link.coupang.com/a/jDhf2MEIXQ",
     "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC+%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%AB%E3%83%BC+%E3%82%AD%E3%83%83%E3%83%88",
-    "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC%20%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%AB%E3%83%BC%20%E3%82%AD%E3%83%83%E3%83%88/"
+    "rakuten": "https://search.rakuten.co.jp/search/mall/%E3%82%A6%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%BC%20%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%AB%E3%83%BC%20%E3%82%AD%E3%83%83%E3%83%88/",
+    "amazon_us": "https://www.amazon.com/s?k=whiskey+smoker+kit"
    },
    "shorts": {
     "ko": "https://youtube.com/shorts/1fnVd22XeIk",
