@@ -46,7 +46,7 @@
     flex:none; font-size:11px; font-weight:800; letter-spacing:.02em; line-height:1.2;
     color:var(--accent-ink); background:var(--accent); border-radius:6px; padding:4px 6px; margin-top:1px;
   }
-  .disclosure p{margin:0; font-size:12.5px; color:var(--sub); line-height:1.45;}
+  .disclosure p{margin:0; font-size:12.5px; color:var(--sub); line-height:1.45; white-space:pre-line;}
 
   /* list + cards */
   .list{display:flex; flex-direction:column; gap:18px;}
@@ -86,6 +86,14 @@
   .buy:hover{filter:brightness(1.04);}
   .buy:active{transform:translateY(1px) scale(.995);}
   .buy .arrow{font-size:20px; line-height:1;}
+  .buy-row{display:flex; gap:10px;}
+  .buy-row .buy{
+    flex:1 1 0; min-width:0; padding-left:8px; padding-right:8px; gap:5px;
+    font-size:clamp(13.5px,4vw,16.5px); letter-spacing:-.02em; white-space:nowrap;
+  }
+  .buy-row .buy .arrow{font-size:17px;}
+  .buy.amazon{background:#FF9900; color:#1A1408; box-shadow:0 8px 22px rgba(255,153,0,.26);}
+  .buy.rakuten{background:#BF0000; color:#fff; box-shadow:0 8px 22px rgba(191,0,0,.26);}
   .sub-links{display:flex; flex-direction:column; gap:8px; margin-top:10px;}
   .short-link{
     display:flex; align-items:center; justify-content:center; gap:7px;
@@ -136,6 +144,7 @@
 
   <footer>
     <p data-i18n="footerNote">가격·재고·배송 조건은 쿠팡 페이지 기준이며 달라질 수 있어요.</p>
+    <p data-i18n="footerDisclosure">쿠팡 파트너스 · PR</p>
     <p>무엇이든 · なんでも</p>
   </footer>
 </div>
@@ -153,8 +162,11 @@
       disclosure: '이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
       latest: '최신',
       buy: '쿠팡에서 바로 구매하기',
+      buyAmazon: 'Amazonで見る',
+      buyRakuten: '楽天市場で見る',
       watchShort: '이 아이템 소개한 쇼츠 보기',
       footerNote: '가격·재고·배송 조건은 쿠팡 페이지 기준이며 달라질 수 있어요.',
+      footerDisclosure: '쿠팡 파트너스 · PR',
       loading: '불러오는 중…',
       empty: '아직 등록된 아이템이 없어요.',
       error: '아이템 목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.'
@@ -164,13 +176,16 @@
       brand: 'なんでも',
       brandSub: 'おすすめアイテム',
       heading: 'なんでも おすすめアイテム',
-      lead: 'ショートで紹介したアイテムをひとつにまとめました。購入ボタンからCoupangへ直接つながります。',
-      pressNote: 'PR · Coupang Partners',
-      disclosure: 'このページはCoupang Partnersの活動の一環として、紹介料を受け取ることがあります。',
+      lead: 'ショートで紹介したアイテムをひとつにまとめました。ボタンからAmazonまたは楽天市場へ直接つながります。',
+      pressNote: 'PR · Amazonアソシエイト・楽天アフィリエイト',
+      disclosure: 'Amazonのアソシエイトとして、適格販売により収入を得ています。\n※本ページはプロモーション（楽天アフィリエイト）を含みます。',
       latest: '最新',
       buy: 'Coupangで今すぐ見る',
+      buyAmazon: 'Amazonで見る',
+      buyRakuten: '楽天市場で見る',
       watchShort: 'このアイテムを紹介したショートを見る',
-      footerNote: '価格・在庫・配送条件はCoupangページ時点のもので、変わることがあります。',
+      footerNote: '価格・在庫・配送条件はAmazon・楽天市場の各ページ時点のもので、変わることがあります。',
+      footerDisclosure: 'Amazonアソシエイト・楽天アフィリエイト・PR',
       loading: '読み込み中…',
       empty: 'まだアイテムがありません。',
       error: 'アイテムを読み込めませんでした。しばらくしてから再度お試しください。'
@@ -261,13 +276,29 @@
         body.appendChild(ul);
       }
 
-      if (it.buy_url) {
-        var buy = el('a', 'buy');
-        buy.href = it.buy_url; buy.target = '_blank';
-        buy.rel = 'noopener sponsored';
-        buy.appendChild(el('span', '', t.buy));
-        buy.appendChild(el('span', 'arrow', '→')).setAttribute('aria-hidden', 'true');
-        body.appendChild(buy);
+      // 언어별 구매 링크: ko=쿠팡, ja=Amazon Japan + 楽天市場 (buy_urls가 없으면 buy_url 폴백)
+      var bu = it.buy_urls || {};
+      var buyLinks = [];
+      if (lang === 'ja') {
+        if (bu.amazon_jp) buyLinks.push({ cls: 'buy amazon', href: bu.amazon_jp, label: t.buyAmazon });
+        if (bu.rakuten) buyLinks.push({ cls: 'buy rakuten', href: bu.rakuten, label: t.buyRakuten });
+        if (!buyLinks.length && (bu.ko || it.buy_url)) buyLinks.push({ cls: 'buy', href: bu.ko || it.buy_url, label: t.buy });
+      } else {
+        var koUrl = bu.ko || it.buy_url;
+        if (koUrl) buyLinks.push({ cls: 'buy', href: koUrl, label: t.buy });
+      }
+
+      if (buyLinks.length) {
+        var row = el('div', buyLinks.length > 1 ? 'buy-row' : 'buy-single');
+        buyLinks.forEach(function (b) {
+          var a = el('a', b.cls);
+          a.href = b.href; a.target = '_blank';
+          a.rel = 'noopener sponsored';
+          a.appendChild(el('span', '', b.label));
+          a.appendChild(el('span', 'arrow', '→')).setAttribute('aria-hidden', 'true');
+          row.appendChild(a);
+        });
+        body.appendChild(row);
         var sub = el('div', 'sub-links');
         var shorts = it.shorts || {};
         var shortUrl = shorts[lang] || shorts.ko || shorts.ja;

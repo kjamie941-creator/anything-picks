@@ -1,7 +1,8 @@
 # 추천템 링크 허브 (`hub/`)
 
 쇼츠로 유입된 시청자가 **채널 프로필 첫 번째 링크**를 눌렀을 때 열리는 모바일용 초경량 정적 페이지입니다.
-유튜브 쇼츠는 댓글·설명란의 외부 URL 클릭이 막혀 있어, 쿠팡 파트너스 구매 동선을 이 페이지 한 곳으로 모읍니다.
+유튜브 쇼츠는 댓글·설명란의 외부 URL 클릭이 막혀 있어, 제휴 구매 동선을 이 페이지 한 곳으로 모읍니다.
+한국어 모드는 **쿠팡**, 일본어 모드는 **Amazon Japan(amazon.co.jp) · 楽天市場(search.rakuten.co.jp)** 버튼을 보여 줍니다.
 
 - 한국어: `https://<배포주소>/` 또는 `?lang=ko` — **무엇이든 추천템 모음**
 - 일본어: `https://<배포주소>/?lang=ja` — **なんでも おすすめアイテム**
@@ -15,9 +16,13 @@
 | `img/<topic id>.webp` | 상품 카드 썸네일 (4:3, ~30KB). |
 | `vercel.json` | `items.json`·`index.html` 캐시 재검증 헤더. |
 
-- 상단 고정: 브랜드 → 제목 → **공정위(쿠팡 파트너스) 대가성 문구 배너** → 상품 카드.
-- 각 카드: 썸네일 + `최신` 배지 → 상품명 → 가격·평점 → 한 줄 설명 → 포인트 3개 → **눈에 띄는 구매 버튼(쿠팡 파트너스 링크)** → 해당 쇼츠 링크.
-- 공정위 문구는 페이지 상단 배너와 `factory.py`가 메타데이터(설명란·캡션·고정댓글)에 넣는 문구를 그대로 사용합니다.
+- 상단 고정: 브랜드 → 제목 → **대가성 문구 배너** → 상품 카드.
+  - ko: `PR · 쿠팡 파트너스` / 쿠팡 파트너스 고지
+  - ja: `PR · Amazonアソシエイト・楽天アフィリエイト` / Amazon アソシエイト + 楽天アフィリエイト 고지
+- 각 카드: 썸네일 + `최신` 배지 → 상품명 → 가격·평점 → 한 줄 설명 → 포인트 3개 → **구매 버튼** → 해당 쇼츠 링크.
+  - ko: 쿠팡 버튼 1개 (`buy_urls.ko`)
+  - ja: `Amazonで見る` + `楽天市場で見る` 버튼 나란히 (`buy_urls.amazon_jp` / `buy_urls.rakuten`)
+- 공정위 문구는 페이지 상단 배너와 `factory.py`가 메타데이터(설명란)에 넣는 문구를 그대로 사용합니다.
 
 ## 새 상품 자동 추가 (factory.py)
 
@@ -43,6 +48,23 @@
 
 `hub` 블록을 비워 두어도 `coupang.product_name_ko/_ja`와 제목으로 대체되어 항목이 추가됩니다.
 썸네일은 `hub/img/<id>.webp`로 직접 넣으면 됩니다(예: 4:3 크롭, 756×567, WebP 품질 80).
+
+### 제휴 링크 슬롯 (`buy_urls`)
+
+`build_hub_item()`은 기존 `buy_url`(한국어 = 쿠팡, 구버전 호환)과 함께 언어별 `buy_urls`를 넣습니다.
+
+```json
+"buy_url": "https://www.coupang.com/vp/products/...",
+"buy_urls": {
+  "ko": "https://www.coupang.com/vp/products/...",
+  "amazon_jp": "https://www.amazon.co.jp/s?k=<검색어>",
+  "rakuten": "https://search.rakuten.co.jp/search/mall/<검색어>/"
+}
+```
+
+- `amazon_jp`: `topics/<id>.json → amazon_jp.affiliate_url` → `product_url` → `asin` → `search_keywords_ja[0]` 순. `AMAZON_JP_TAG`(또는 `config.json → amazon_jp.tag`)가 있으면 amazon.co.jp URL 에 `?tag=...`를 자동 부착합니다.
+- `rakuten`: `topics/<id>.json → rakuten.affiliate_url` → `product_url` → `search_keywords_ja[0]` 순. 실제 수익 링크는 楽天アフィリエイト管理画面で発行한 URL을 `affiliate_url`에 넣습니다(환경변수 `RAKUTEN_AFFILIATE_ID`는 설정 표시용).
+- 인덱스 페이지는 `buy_urls`가 없는 예전 항목이면 `buy_url`로 폴백합니다.
 
 ## 배포
 
