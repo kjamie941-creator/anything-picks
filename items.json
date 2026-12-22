@@ -33,7 +33,10 @@
     ]
    },
    "buy_url": "https://www.coupang.com/vp/products/8918330020?vendorItemId=21675127652",
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/wKVB6GovbrU",
+    "ja": "https://youtube.com/shorts/x4qBkNNK-0Y"
+   },
    "thumb": "img/daily_20261222.webp",
    "accent": "#5CE6A0"
   },
