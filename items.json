@@ -39,7 +39,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FAB%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%20%E8%85%B9%E7%AD%8B%2F",
     "amazon_us": "https://www.amazon.com/s?k=ab+slide+roller"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/3lVluoa_46k",
+    "ja": "https://youtube.com/shorts/pZd4O7wA4ec"
+   },
    "thumb": "img/daily_20261223.webp",
    "accent": "#3ED6FF"
   },
