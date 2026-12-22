@@ -61,13 +61,13 @@
   "ko": "https://www.coupang.com/vp/products/...",
   "amazon_jp": "https://www.amazon.co.jp/s?k=<검색어>",
   "amazon_us": "https://www.amazon.com/s?k=<영어 검색어>",
-  "rakuten": "https://search.rakuten.co.jp/search/mall/<검색어>/"
+  "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=<encoded search.rakuten.co.jp URL>"
 }
 ```
 
 - `amazon_jp`: `topics/<id>.json → amazon_jp.affiliate_url` → `product_url` → `asin` → `search_keywords_ja[0]` 순. `AMAZON_JP_TAG`(또는 `config.json → amazon_jp.tag`)가 있으면 amazon.co.jp URL 에 `?tag=...`를 자동 부착합니다.
 - `amazon_us`: `topics/<id>.json → amazon_us.affiliate_url` → `product_url` → `asin` → `search_keywords_en[0]` 순. `AMAZON_US_TAG`(또는 `config.json → amazon_us.tag`)가 있으면 amazon.com URL 에 `?tag=...`를 자동 부착합니다. 영어 키워드·상품 정보가 없으면 `buy_urls.amazon_us`를 넣지 않습니다.
-- `rakuten`: `topics/<id>.json → rakuten.affiliate_url` → `product_url` → `search_keywords_ja[0]` 순. 실제 수익 링크는 楽天アフィリエイト管理画面で発行한 URL을 `affiliate_url`에 넣습니다(환경변수 `RAKUTEN_AFFILIATE_ID`는 설정 표시용).
+- `rakuten`: `topics/<id>.json → rakuten.affiliate_url` → `product_url` → `search_keywords_ja[0]` 순. `affiliate_url`(楽天アフィリエイト管理画面で発行한 URL)은 그대로 쓰고, `product_url`·검색 URL 은 `config.json → rakuten.affiliate_id`(또는 `RAKUTEN_AFFILIATE_ID`)가 있으면 공식 hgc 링크 `https://hb.afl.rakuten.co.jp/hgc/<id>/?pc=<urlencoded target URL>`로 감쌉니다.
 - 인덱스 페이지는 `buy_urls`가 없는 예전 항목이면 `buy_url`로 폴백합니다.
 
 ## 배포
