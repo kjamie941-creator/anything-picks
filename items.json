@@ -1,6 +1,132 @@
 {
- "updated_at": "2026-12-23",
+ "updated_at": "2026-12-24",
  "items": [
+  {
+   "id": "daily_20261224",
+   "created_at": "2026-12-24",
+   "name": {
+    "ko": "데이앤데이 메탈 슬라이딩 2단 선반 와이드형",
+    "ja": "デイアンデイ メタルスライディング2段ワイド型ラック"
+   },
+   "price": {
+    "ko": "28,710원",
+    "ja": "28,710ウォン"
+   },
+   "note": {
+    "ko": "쿠팡 로켓배송 · 평점 5.0 · 리뷰 523건 · 2026-12-23 역대 최저가",
+    "ja": "Coupangロケット配送・評価5.0・レビュー523件・2026-12-23過去最安値"
+   },
+   "tagline": {
+    "ko": "좁은 싱크대 하부장에 2단 서랍을 통째로. 철제 와이어 서랍 두 개가 앞으로 미끄러져 안쪽 물건까지 한 번에 꺼내는 슬라이딩 선반. 28×37×43.5cm, 2.9kg.",
+    "ja": "狭いシンク下に2段の引出しを丸ごと。スチールワイヤーの引出し2つが手前にスライドし、奥の物まで一度に取り出せるラック。28×37×43.5cm、2.9kg。"
+   },
+   "points": {
+    "ko": [
+     "카본 스틸 와이어 슬라이딩 서랍 2단 · 서랍마다 26×36cm",
+     "가로 28 · 깊이 37 · 높이 43.5cm · 약 2.9kg",
+     "바닥 이탈 방지 패널 · 미끄럼 방지 패드 · 조립식(육각렌치)"
+    ],
+    "ja": [
+     "カーボンスチールワイヤー スライド引出し2段・各26×36cm",
+     "幅28・奥行37・高さ43.5cm・約2.9kg",
+     "落下防止底板パネル・滑り止めパッド・組立式(六角レンチ)"
+    ]
+   },
+   "buy_url": "https://www.coupang.com/vp/products/1816788933?itemId=8432098294&vendorItemId=75719709857",
+   "buy_urls": {
+    "ko": "https://www.coupang.com/vp/products/1816788933?itemId=8432098294&vendorItemId=75719709857",
+    "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%B3%E3%82%AF%E4%B8%8B+%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E5%BC%8F+2%E6%AE%B5%E3%83%A9%E3%83%83%E3%82%AF&tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B7%E3%83%B3%E3%82%AF%E4%B8%8B%20%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E5%BC%8F%202%E6%AE%B5%E3%83%A9%E3%83%83%E3%82%AF%2F",
+    "amazon_us": "https://www.amazon.com/s?k=under+sink+sliding+organizer"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261224.webp",
+   "accent": "#6FE3B0"
+  },
+  {
+   "id": "daily_20261223_booklight",
+   "created_at": "2026-12-23",
+   "name": {
+    "ko": "소이믹스 라이트업 휴대용 북라이트 SOLITE1",
+    "ja": "ソイミックス ライトアップ ブックライト SOLITE1"
+   },
+   "price": {
+    "ko": "14,890원",
+    "ja": "14,890ウォン"
+   },
+   "note": {
+    "ko": "쿠팡 로켓배송 · 3색 온도 · 5단계 밝기 · 50g",
+    "ja": "Coupangロケット配送・3色・5段階・50g"
+   },
+   "tagline": {
+    "ko": "36×115×11mm, 50g 초슬림 꺾임형 북라이트. 주광색·주백색·전구색 3색 온도와 5단계 밝기로 침대에서도 눈 편하게, 접어서 책 위에 세워 쓰는 LED 스탠드.",
+    "ja": "36×115×11mm・50gの超薄型折りたたみブックライト。昼光色・昼白色・電球色の3色と5段階の明るさでベッドでも目にやさしく、折りたたんで本の上に立てて使えるLEDスタンド。"
+   },
+   "points": {
+    "ko": [
+     "주광색·주백색·전구색 3색 온도 × 5단계 밝기",
+     "36×115×11mm · 50g · 꺾임형(접이식) 스탠드",
+     "KC 인증 YU101554-21001 · DC 5V/1A 충전식"
+    ],
+    "ja": [
+     "昼光色・昼白色・電球色の3色×5段階",
+     "36×115×11mm・50g・折りたたみ式スタンド",
+     "KC認証 YU101554-21001・DC 5V/1A充電式"
+    ]
+   },
+   "buy_url": "https://www.coupang.com/vp/products/9124447775?vendorItemId=93812036828",
+   "buy_urls": {
+    "ko": "https://www.coupang.com/vp/products/9124447775?vendorItemId=93812036828",
+    "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%83%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88+%E8%AA%AD%E6%9B%B8%E7%81%AF&tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%96%E3%83%83%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%88%20%E8%AA%AD%E6%9B%B8%E7%81%AF%2F",
+    "amazon_us": "https://www.amazon.com/s?k=book+light"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261223_booklight.webp",
+   "accent": "#FFCF6B"
+  },
+  {
+   "id": "daily_20261223_caddytalk",
+   "created_at": "2026-12-23",
+   "name": {
+    "ko": "캐디톡 큐브 CaddyTalk CUBE",
+    "ja": "キャディトーク CUBE CaddyTalk CUBE"
+   },
+   "price": {
+    "ko": "156,620원",
+    "ja": "156,620ウォン"
+   },
+   "note": {
+    "ko": "쿠팡 판매가 · 2026-12-23 확인 · 6배율 · 1,000m · 140g · IP55",
+    "ja": "Coupang販売価格・2026-12-23確認・6倍・1,000m・140g・IP55"
+   },
+   "tagline": {
+    "ko": "카트에서 동반자 공과 핀을 차례로 찍는 삼각측정 캐디모드. 온도·고도·습도를 반영하는 환경 슬로프 E-Slope, 6배율·1,000m, 140g 큐브 바디.",
+    "ja": "カートから同伴者のボールとピンを順に狙う三角測量キャディモード。気温・高度・湿度を反映する環境スロープE-Slope、6倍・1,000m、140gのキューブボディ。"
+   },
+   "points": {
+    "ko": [
+     "캐디모드 삼각측정 — 공 → 핀 추천 거리",
+     "E-Slope 환경 슬로프 · 6배율 · 최대 1,000m",
+     "140g · 89×54×28mm · USB-C · IP55"
+    ],
+    "ja": [
+     "キャディモード三角測量 — ボール→ピンの推奨距離",
+     "E-Slope環境スロープ・6倍・最大1,000m",
+     "140g・89×54×28mm・USB-C・IP55"
+    ]
+   },
+   "buy_url": "https://www.coupang.com/np/search?q=%EC%BA%90%EB%94%94%ED%86%A1%20%ED%81%90%EB%B8%8C",
+   "buy_urls": {
+    "ko": "https://www.coupang.com/np/search?q=%EC%BA%90%EB%94%94%ED%86%A1%20%ED%81%90%EB%B8%8C",
+    "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%87%E3%82%A3%E3%83%88%E3%83%BC%E3%82%AF+%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96&tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AD%E3%83%A3%E3%83%87%E3%82%A3%E3%83%88%E3%83%BC%E3%82%AF%20%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%2F",
+    "amazon_us": "https://www.amazon.com/dp/B0BXMT722V"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261223_caddytalk.webp",
+   "accent": "#C8F25C"
+  },
   {
    "id": "daily_20261223",
    "created_at": "2026-12-23",
