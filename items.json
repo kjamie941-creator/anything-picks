@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-25",
+ "updated_at": "2026-12-26",
  "items": [
+  {
+   "id": "daily_20261226",
+   "created_at": "2026-12-26",
+   "name": {
+    "ko": "필립스 파워 다지기 3000 시리즈 HR1503/00 (2L 유리·4중 칼날)",
+    "ja": "フィリップス パワーチョッパー 3000シリーズ HR1503/00（2Lガラス・4枚刃）"
+   },
+   "price": {
+    "ko": "48,190원",
+    "ja": "48,190ウォン"
+   },
+   "note": {
+    "ko": "쿠팡 로켓배송 · 평점 4.8 · 리뷰 약 700건 · 2026-12-26 확인",
+    "ja": "Coupangロケット配送・評価4.8・レビュー約700件・2026-12-26確認"
+   },
+   "tagline": {
+    "ko": "양파·마늘·고기를 버튼 한 번에 몇 초 만에 다지는 500W 모터·4중 칼날 초퍼. 2L 유리 용기, 2단 속도, 식기세척기 사용 가능. 칼질 스트레스를 줄이는 주방 꿀템.",
+    "ja": "玉ねぎ・にんにく・肉をボタン1つで数秒に。500Wモーターと4枚刃のチョッパー。2Lガラスボウル、2段階速度、食洗機対応。包丁ストレスを減らす台所の頼れる相棒。"
+   },
+   "points": {
+    "ko": [
+     "500W 모터 + 4중 스테인리스 S자 칼날(PowerChop) · 27,000RPM",
+     "2L 유리 용기 · 2단계 속도 + 순간작동(펄스) · 용기·칼날 식기세척기 OK",
+     "221×271×180mm · 2.08kg · KC 안전인증 SU073139-25001 · 2년 무상"
+    ],
+    "ja": [
+     "500Wモーター＋4枚ステンレスS字刃（PowerChop）・27,000RPM",
+     "2Lガラスボウル・2段階速度＋パルス・食洗機対応",
+     "221×271×180mm・2.08kg・KC認証 SU073139-25001・2年保証"
+    ]
+   },
+   "buy_url": "https://www.coupang.com/vp/products/9153737002?itemId=26956911561&vendorItemId=93925926709",
+   "buy_urls": {
+    "ko": "https://www.coupang.com/vp/products/9153737002?itemId=26956911561&vendorItemId=93925926709",
+    "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9+%E3%83%91%E3%83%AF%E3%83%BC%E3%83%81%E3%83%A7%E3%83%83%E3%83%91%E3%83%BC+HR1503&tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%83%91%E3%83%AF%E3%83%BC%E3%83%81%E3%83%A7%E3%83%83%E3%83%91%E3%83%BC%20HR1503%2F",
+    "amazon_us": "https://www.amazon.com/s?k=philips+chopper+HR1503"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261226.webp",
+   "accent": "#FF8B4D"
+  },
   {
    "id": "daily_20261225",
    "created_at": "2026-12-25",
