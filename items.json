@@ -39,7 +39,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%82%B9%20%E3%83%91%E3%83%AF%E3%83%BC%E3%83%81%E3%83%A7%E3%83%83%E3%83%91%E3%83%BC%20HR1503%2F",
     "amazon_us": "https://www.amazon.com/s?k=philips+chopper+HR1503"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/lHkjLE5wh8Q",
+    "ja": "https://youtube.com/shorts/8XABoNSJWLM"
+   },
    "thumb": "img/daily_20261226.webp",
    "accent": "#FF8B4D"
   },
