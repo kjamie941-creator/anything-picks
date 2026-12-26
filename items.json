@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-26",
+ "updated_at": "2026-12-27",
  "items": [
+  {
+   "id": "daily_20261227",
+   "created_at": "2026-12-27",
+   "name": {
+    "ko": "오아 무선 온열 롤링넥 목 어깨 마사지기 OMSG-030SC (샌드크림)",
+    "ja": "オア ローリングネック 首・肩 温熱マッサージャー OMSG-030SC（サンドクリーム）"
+   },
+   "price": {
+    "ko": "39,900원",
+    "ja": "39,900ウォン"
+   },
+   "note": {
+    "ko": "쿠팡 로켓배송 · 평점 5.0 · 후기 28건 · 2026-12-26 확인",
+    "ja": "Coupangロケット配送・評価5.0・レビュー28件・2026-12-26確認"
+   },
+   "tagline": {
+    "ko": "목 뒤에 걸치고 버튼 한 번. 크기와 높이가 다른 8개 듀얼 마사지볼이 3D로 주무르고, 약 42±5℃ 온열까지 더한 무선 목·어깨 마사지기. 최대 210분 사용, 접어서 서랍에 쏙.",
+    "ja": "首に掛けてボタン1つ。大きさも高さも違う8個のデュアルボールが3Dで揉みほぐし、約42±5℃の温熱も加えるワイヤレスの首・肩マッサージャー。最大210分使えて、折りたたんで収納もすっきり。"
+   },
+   "points": {
+    "ko": [
+     "8개 듀얼 마사지볼 3D 롤링 · 2600RPM AC 모터",
+     "정·역회전 · 2단계 속도 · 약 42±5℃ 온열",
+     "최대 210분 무선(2,000mAh·USB-C) · 1.35kg · 펼치면 폭 1,250mm · 커버 분리 세탁"
+    ],
+    "ja": [
+     "8個のデュアルボール3Dローリング・2600RPM ACモーター",
+     "正逆回転・2段階スピード・約42±5℃の温熱",
+     "最大210分ワイヤレス（2,000mAh・USB-C）・1.35kg・広げると幅1,250mm・カバー取り外して洗濯可"
+    ]
+   },
+   "buy_url": "https://www.coupang.com/vp/products/9769407658?itemId=29241300588&vendorItemId=96159806030",
+   "buy_urls": {
+    "ko": "https://www.coupang.com/vp/products/9769407658?itemId=29241300588&vendorItemId=96159806030",
+    "amazon_jp": "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%82%A2+%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%8D%E3%83%83%E3%82%AF+%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC&tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AA%E3%82%A2%20%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%8D%E3%83%83%E3%82%AF%20%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%2F",
+    "amazon_us": "https://www.amazon.com/s?k=oa+rolling+neck+massager"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261227.webp",
+   "accent": "#FF5F45"
+  },
   {
    "id": "daily_20261226",
    "created_at": "2026-12-26",
