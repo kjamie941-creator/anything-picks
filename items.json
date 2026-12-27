@@ -39,7 +39,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%AB%20X%20Pro%20S%20%E5%A4%96%E9%AA%A8%E6%A0%BC%2F",
     "amazon_us": "https://www.amazon.com/s?k=hypershell+x+pro+s+exoskeleton"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/13yfMp9RVoU",
+    "ja": "https://youtube.com/shorts/l_nb_MfOdYY"
+   },
    "thumb": "img/daily_20261227b_exo.webp",
    "accent": "#FF7A1A"
   },
