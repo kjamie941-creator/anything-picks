@@ -171,6 +171,7 @@
       disclosure: '이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
       latest: '최신',
       buy: '쿠팡에서 바로 구매하기',
+      buyOfficial: '공식 판매처에서 보기',
       buyAmazon: 'Amazonで見る',
       buyRakuten: '楽天市場で見る',
       globalBuy: 'Amazon.com (Global)',
@@ -192,6 +193,7 @@
       disclosure: 'Amazonのアソシエイトとして、適格販売により収入を得ています。\n※本ページはプロモーション（楽天アフィリエイト）を含みます。',
       latest: '最新',
       buy: 'Coupangで今すぐ見る',
+      buyOfficial: '公式ストアで見る',
       buyAmazon: 'Amazonで見る',
       buyRakuten: '楽天市場で見る',
       globalBuy: 'Amazon.com (Global)',
@@ -290,15 +292,27 @@
       }
 
       // 언어별 구매 링크: ko=쿠팡, ja=Amazon Japan + 楽天市場 (buy_urls가 없으면 buy_url 폴백)
+      // 쿠팡 URL이 아닌 공식 판매처 링크는 버튼 문구를 '공식 판매처에서 보기'로 바꾼다.
       var bu = it.buy_urls || {};
       var buyLinks = [];
+      var isCoupangUrl = function (u) {
+        try { var h = new URL(u, location.href).hostname.toLowerCase(); return h === 'coupang.com' || /\.coupang\.com$/.test(h); }
+        catch (e) { return false; }
+      };
       if (lang === 'ja') {
-        if (bu.amazon_jp) buyLinks.push({ cls: 'buy amazon', href: bu.amazon_jp, label: t.buyAmazon });
-        if (bu.rakuten) buyLinks.push({ cls: 'buy rakuten', href: bu.rakuten, label: t.buyRakuten });
-        if (!buyLinks.length && (bu.ko || it.buy_url)) buyLinks.push({ cls: 'buy', href: bu.ko || it.buy_url, label: t.buy });
+        if (bu.amazon_jp) buyLinks.push({ cls: 'buy amazon', href: bu.amazon_jp, label: t.buyAmazon, rel: 'noopener sponsored' });
+        if (bu.rakuten) buyLinks.push({ cls: 'buy rakuten', href: bu.rakuten, label: t.buyRakuten, rel: 'noopener sponsored' });
+        if (!buyLinks.length && (bu.ko || it.buy_url)) {
+          var jaFallback = bu.ko || it.buy_url;
+          var jaCoup = isCoupangUrl(jaFallback);
+          buyLinks.push({ cls: 'buy', href: jaFallback, label: jaCoup ? t.buy : t.buyOfficial, rel: jaCoup ? 'noopener sponsored' : 'noopener' });
+        }
       } else {
         var koUrl = bu.ko || it.buy_url;
-        if (koUrl) buyLinks.push({ cls: 'buy', href: koUrl, label: t.buy });
+        if (koUrl) {
+          var koCoup = isCoupangUrl(koUrl);
+          buyLinks.push({ cls: 'buy', href: koUrl, label: koCoup ? t.buy : t.buyOfficial, rel: koCoup ? 'noopener sponsored' : 'noopener' });
+        }
       }
 
       if (buyLinks.length) {
@@ -306,7 +320,7 @@
         buyLinks.forEach(function (b) {
           var a = el('a', b.cls);
           a.href = b.href; a.target = '_blank';
-          a.rel = 'noopener sponsored';
+          a.rel = b.rel || 'noopener sponsored';
           a.appendChild(el('span', '', b.label));
           a.appendChild(el('span', 'arrow', '→')).setAttribute('aria-hidden', 'true');
           row.appendChild(a);

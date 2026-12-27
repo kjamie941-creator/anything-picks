@@ -2,6 +2,48 @@
  "updated_at": "2026-12-27",
  "items": [
   {
+   "id": "daily_20261227b_exo",
+   "created_at": "2026-12-27",
+   "name": {
+    "ko": "하이퍼쉘 X Pro S 웨어러블 외골격 (Hypershell X Pro S)",
+    "ja": "Hypershell X Pro S 外骨格パワードスーツ（ハイパーシェル X Pro S）"
+   },
+   "price": {
+    "ko": "1,740,000원~",
+    "ja": "¥174,616~"
+   },
+   "note": {
+    "ko": "롯데하이마트 공식 1,740,000원 · 공식판매처 1,790,000원 · 2026-12-27 확인",
+    "ja": "日本公式ストア ¥174,616（1/4まで8%OFF）・Amazon ¥189,800"
+   },
+   "tagline": {
+    "ko": "허리 벨트와 허벅지 스트랩으로 착용하는 고관절 외골격. 모터 2개가 최대 800W·18N·m로 걸음마다 다리를 밀어주고, AI가 계단·오르막 등 10가지 모드를 인식합니다. 배터리 1개로 최대 17.5km, 본체 1.8kg.",
+    "ja": "腰ベルトと太もものストラップで装着する股関節外骨格。2基のモーターが最大800W・18N·mで踏み出す脚を押し、AIが階段・上り坂など10モードを認識。バッテリー1本で最大17.5km、本体1.8kg。"
+   },
+   "points": {
+    "ko": [
+     "2모터 최대 800W · 최대 토크 18N·m · 응답 0.31초",
+     "AI HyperIntuition · 10가지 지능형 모드(계단·오르막·내리막·산악·러닝 등)",
+     "72Wh 배터리 1개로 최대 17.5km · IP54 · -10℃ · 1.8kg 접이식"
+    ],
+    "ja": [
+     "2モーター最大800W・最大トルク18N·m・応答0.31秒",
+     "AI HyperIntuition・10種のアシストモード（階段・上り坂・下り坂・山道・ランニングなど）",
+     "72Whバッテリー1本で最大17.5km・IP54・-10℃・1.8kg折りたたみ式"
+    ]
+   },
+   "buy_url": "https://hypershell.ai.kr/product/detail.html?product_no=83",
+   "buy_urls": {
+    "ko": "https://hypershell.ai.kr/product/detail.html?product_no=83",
+    "amazon_jp": "https://www.amazon.co.jp/dp/B0HS3DV58N?tag=nandemo7-22",
+    "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%AB%20X%20Pro%20S%20%E5%A4%96%E9%AA%A8%E6%A0%BC%2F",
+    "amazon_us": "https://www.amazon.com/s?k=hypershell+x+pro+s+exoskeleton"
+   },
+   "shorts": {},
+   "thumb": "img/daily_20261227b_exo.webp",
+   "accent": "#FF7A1A"
+  },
+  {
    "id": "daily_20261227",
    "created_at": "2026-12-27",
    "name": {
