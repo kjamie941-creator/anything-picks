@@ -81,7 +81,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AC%E3%82%B9%E7%B8%84%E8%B7%B3%E3%81%B3%20%E5%AE%A4%E5%86%85%20%E3%82%A2%E3%83%97%E3%83%AA%2F",
     "amazon_us": "https://www.amazon.com/s?k=atflee+piu+smart+jump+rope"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/eRLkqLnFCUM",
+    "ja": "https://youtube.com/shorts/Gfp1X6Qtn0s"
+   },
    "thumb": "img/daily_20261228.webp",
    "accent": "#FF5A36"
   },
@@ -168,7 +171,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%AA%E3%82%A2%20%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%8D%E3%83%83%E3%82%AF%20%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%2F",
     "amazon_us": "https://www.amazon.com/s?k=oa+rolling+neck+massager"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/qYXYQa_4Lfs",
+    "ja": "https://youtube.com/shorts/M2fbQcJJ0Mg"
+   },
    "thumb": "img/daily_20261227.webp",
    "accent": "#FF5F45"
   },
