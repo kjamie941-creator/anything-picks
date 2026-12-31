@@ -39,7 +39,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%82%8A%E3%82%93%E3%81%94%20%E7%9A%AE%E3%82%80%E3%81%8D%E5%99%A8%2F",
     "amazon_us": "https://www.amazon.com/s?k=apple+peeler+corer+slicer"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/p_cKn5d1IkM",
+    "ja": "https://youtube.com/shorts/OfzA33hkK-Y"
+   },
    "thumb": "img/daily_20270101.webp",
    "accent": "#FF4B3E"
   },
