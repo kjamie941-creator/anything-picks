@@ -39,7 +39,10 @@
     "rakuten": "https://hb.afl.rakuten.co.jp/hgc/5b52313f.13b5313b.5b523140.671db230/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E3%83%9F%E3%83%8B%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%20%E3%83%9A%E3%83%80%E3%83%AB%E9%81%8B%E5%8B%95%2F",
     "amazon_us": "https://www.amazon.com/s?k=mini+exercise+bike+pedal+exerciser"
    },
-   "shorts": {},
+   "shorts": {
+    "ko": "https://youtube.com/shorts/8HokeQK5vB8",
+    "ja": "https://youtube.com/shorts/qVJ4q1o5UhA"
+   },
    "thumb": "img/daily_20270102.webp",
    "accent": "#2FE3B0"
   },
